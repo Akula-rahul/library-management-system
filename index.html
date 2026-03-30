@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Library Management</h1>
+    <p>Manage books, members, lendings, and returns.</p>
+  </header>
+
+  <main>
+    <section class="grid">
+      <div class="card">
+        <h2>Books</h2>
+        <form id="book-form">
+          <input name="title" placeholder="Title" required>
+          <input name="author" placeholder="Author" required>
+          <input name="genre" placeholder="Genre">
+          <input name="copies_available" type="number" min="0" placeholder="Copies" value="1">
+          <button type="submit">Add Book</button>
+        </form>
+        <div id="books-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Members</h2>
+        <form id="member-form">
+          <input name="name" placeholder="Name" required>
+          <input name="contact" placeholder="Contact">
+          <input name="address" placeholder="Address">
+          <button type="submit">Add Member</button>
+        </form>
+        <div id="members-list"></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Lend a Book</h2>
+        <form id="lending-form">
+          <input name="book_id" type="number" placeholder="Book ID" required>
+          <input name="member_id" type="number" placeholder="Member ID" required>
+          <input name="lend_date" type="date" required>
+          <button type="submit">Lend Book</button>
+        </form>
+        <div id="lendings-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Return a Book</h2>
+        <form id="return-form">
+          <input name="lending_id" type="number" placeholder="Lending ID" required>
+          <input name="return_date" type="date" required>
+          <button type="submit">Return Book</button>
+        </form>
+        <div id="fines-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

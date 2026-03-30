@@ -1,0 +1,13 @@
+﻿{
+  "name": "library-management-backend",
+  "version": "1.0.0",
+  "description": "Simple library management backend for books, members, lending, and fines",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "sqlite3": "^5.1.6"
+  }
+}
